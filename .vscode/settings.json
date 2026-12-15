@@ -1,0 +1,10 @@
+// Skycaptain: Semantic Release Plugin for Forgejo
+//
+// SPDX-License-Identifier: MIT
+//
+{
+  "editor.codeActionsOnSave": {
+    "source.organizeImports.biome": "explicit",
+    "source.fixAll.biome": "explicit"
+  }
+}

@@ -1,0 +1,43 @@
+# Skycaptain: Semantic Release Plugin for Forgejo
+#
+# See https://lefthook.dev/ for usage.
+#
+# SPDX-License-Identifier: MIT
+#
+
+# pre-commit: Quality checks before the commit is finalized
+pre-commit:
+  parallel: true
+  commands:
+    editorconfig-checker:
+      run: bunx editorconfig-checker -- {staged_files}
+      exclude:
+        - test/fixtures/**
+        - bun.lock
+
+    biome-check:
+      glob: "*.{js,ts,cjs,mjs,d.cts,d.mts,jsx,tsx,json,jsonc}"
+      run: bunx biome check --write --no-errors-on-unmatched --files-ignore-unknown=true --colors=off -- {staged_files}
+      stage_fixed: true
+
+    actionlint:
+      glob: "*.{yml,yaml}"
+      run: bunx github-actionlint
+      stage_fixed: true
+
+    publint:
+      glob: "{package.json,index.js,lib/**}"
+      run: bunx publint --strict --pack false
+
+# commit-msg: Enforcing commit message standards
+commit-msg:
+  commands:
+    commitlint:
+      # {1} is the path to the temporary file containing your commit message
+      run: bunx commitlint --edit {1}
+
+# pre-push: The final line of defense
+pre-push:
+  commands:
+    unit-test:
+      run: bun run test

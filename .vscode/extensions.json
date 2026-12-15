@@ -1,0 +1,7 @@
+// Skycaptain: Semantic Release Plugin for Forgejo
+//
+// SPDX-License-Identifier: MIT
+//
+{
+  "recommendations": ["biomejs.biome", "editorconfig.editorconfig"]
+}
