@@ -1,4 +1,9 @@
-
+# Skycaptain: Semantic Release Plugin for Forgejo
+#
+# See https://mise.jdx.dev for usage.
+#
+# SPDX-License-Identifier: MIT
+#
 [env]
 _.path = ["{{ config_root }}/node_modules/.bin"]
 NODE_ENV = { default = "development" }
