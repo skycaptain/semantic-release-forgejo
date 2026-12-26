@@ -17,7 +17,7 @@
         "@biomejs/biome": "2.6.11",
         "@commitlint/cli": "21.3.0",
         "@commitlint/config-conventional": "21.3.0",
-        "ava": "8.6.0",
+        "ava": "8.6.1",
         "c8": "12.0.0",
         "cpy": "13.2.3",
         "editorconfig-checker": "7.0.0",
@@ -300,7 +300,7 @@
 
     "async-sema": ["async-sema@3.1.1", "", {}, "sha512-tLRNUXati5MFePdAk8dw7Qt7DpxPB60ofAgn8WRhW6a2rcimZnYBP9oxHiv0OHy+Wz7kPMG+t4LGdt31+4EmGg=="],
 
-    "ava": ["ava@8.6.0", "", { "dependencies": { "@vercel/nft": "^1.11.0", "acorn": "^8.19.0", "acorn-walk": "^8.3.5", "ansi-styles": "^7.0.0", "arrgv": "^1.0.2", "arrify": "^3.0.0", "callsites": "^4.2.0", "cbor2": "^2.4.0", "chalk": "^6.0.1", "chunkd": "^2.0.1", "ci-info": "^4.4.0", "ci-parallel-vars": "^1.0.1", "cli-truncate": "^6.1.1", "code-excerpt": "^4.0.0", "common-path-prefix": "^3.0.0", "concordance": "^5.0.4", "currently-unhandled": "^0.4.1", "debug": "^4.4.3", "emittery": "^2.2.0", "figures": "^6.1.0", "globby": "^16.2.4", "ignore-by-default": "^2.1.0", "indent-string": "^5.0.0", "is-plain-object": "^5.1.0", "is-promise": "^4.0.0", "matcher": "^7.0.0", "memoize": "^11.0.0", "ms": "^2.1.3", "p-map": "^7.1.1", "package-config": "^5.0.0", "picomatch": "^4.0.7", "plur": "^6.0.0", "pretty-ms": "^10.0.0", "resolve-cwd": "^3.0.0", "slash": "^5.1.0", "stack-utils": "^2.0.6", "supertap": "^3.0.1", "temp-dir": "^3.0.0", "write-file-atomic": "^7.0.1", "yargs": "^18.2.0" }, "peerDependencies": { "@ava/typescript": "*" }, "optionalPeers": ["@ava/typescript"], "bin": { "ava": "./entrypoints/cli.js" } }, "sha512-+dL6qq7ptAtq2Oci0DwgBwMFzyTvEJgl+aLhEFIGUAE5PXU3iTCib5LQ2JBBb3iESCTnxdCbYZfoFICWG++mDA=="],
+    "ava": ["ava@8.6.1", "", { "dependencies": { "@vercel/nft": "^1.11.0", "acorn": "^8.19.0", "acorn-walk": "^8.3.5", "ansi-styles": "^7.0.0", "arrgv": "^1.0.2", "arrify": "^3.0.0", "callsites": "^4.2.0", "cbor2": "^2.4.0", "chalk": "^6.0.1", "chunkd": "^2.0.1", "ci-info": "^4.4.0", "ci-parallel-vars": "^1.0.1", "cli-truncate": "^6.1.1", "code-excerpt": "^4.0.0", "common-path-prefix": "^3.0.0", "concordance": "^5.0.4", "currently-unhandled": "^0.4.1", "debug": "^4.4.3", "emittery": "^2.2.0", "figures": "^6.1.0", "globby": "^16.2.4", "ignore-by-default": "^2.1.0", "indent-string": "^5.0.0", "is-plain-object": "^5.1.0", "is-promise": "^4.0.0", "matcher": "^7.0.0", "memoize": "^11.0.0", "ms": "^2.1.3", "p-map": "^7.1.1", "package-config": "^5.0.0", "picomatch": "^4.0.7", "plur": "^6.0.0", "pretty-ms": "^10.0.0", "resolve-cwd": "^3.0.0", "slash": "^5.1.0", "stack-utils": "^2.0.6", "supertap": "^3.0.1", "temp-dir": "^3.0.0", "write-file-atomic": "^7.0.1", "yargs": "^18.2.0" }, "peerDependencies": { "@ava/typescript": "*" }, "optionalPeers": ["@ava/typescript"], "bin": { "ava": "./entrypoints/cli.js" } }, "sha512-wb4Umq4es7RXDt0tFjEAWQ3MReG9THUD/z9ZzczM1H+UtCfVPg9CNPsSkUdKf81dAaHaLP9NxT9xLJfLMpCWJg=="],
 
     "available-typed-arrays": ["available-typed-arrays@1.0.7", "", { "dependencies": { "possible-typed-array-names": "^1.0.0" } }, "sha512-wvUjBtSGN7+7SjNpq/9M2Tg350UZD3q62IFZLbRAR1bSMlCo1ZaeW+BJ+D090e4hIIZLBcTDWe4Mh4jvUDajzQ=="],
 
